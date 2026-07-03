@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VerdeVida - Cadastro</title>
+    <link rel="stylesheet" href="cadastro.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-top">
+            <span class="logo">VerdeVida</span>
+            <input type="text" placeholder="Buscar plantas..." class="search-bar">
+            <span class="account">Minha Conta</span>
+        </div>
+        <nav class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="quem_somos.html">Quem Somos</a></li>
+            <li><a href="busca.html">Busca</a></li>
+            <li><a href="grade.html">Produtos</a></li>
+            <li><a href="produto.html">Ver Produto</a></li>
+            <li><a href="contato.html">Contato</a></li>
+            <li><a href="cadastro.html">Cadastro</a></li>
+            <li><a href="pedidos.html">Pedidos</a></li>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="form-card">
+            <h2>Criar Conta</h2>
+            <form>
+                <div class="form-group">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="senha">Senha</label>
+                        <input type="password" id="senha" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmar-senha">Confirmar Senha</label>
+                        <input type="password" id="confirmar-senha" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn-submit">Cadastrar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>© 2026 VerdeVida Jardinagem. Projeto Escolar.</p>
+    </footer>
+
+</body>
+</html>

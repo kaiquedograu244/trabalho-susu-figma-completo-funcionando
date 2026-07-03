@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.main-header {
+    background-color: #2d4a43;
+    color: white;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #ffffff;
+    color: #2d4a43;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.search-bar {
+    width: 400px;
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.account {
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.nav-menu {
+    background-color: #2d4a43;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 12px 0;
+}
+
+.nav-menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.nav-menu a.active {
+    text-decoration: underline;
+}
+
+.container {
+    flex: 1;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.orders-section {
+    width: 100%;
+    max-width: 800px;
+}
+
+.orders-section h2 {
+    color: #2d4a43;
+    margin-bottom: 25px;
+    font-size: 22px;
+}
+
+.order-card {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.order-header {
+    background-color: #f1f5f4;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.status {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status-delivered {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.order-body {
+    padding: 20px;
+}
+
+.product-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.product-thumb {
+    width: 60px;
+    height: 60px;
+    background-color: #9bbca6;
+    border-radius: 4px;
+}
+
+.product-info {
+    flex: 1;
+}
+
+.product-name {
+    font-weight: bold;
+    color: #2d4a43;
+    margin-bottom: 4px;
+}
+
+.product-qty {
+    font-size: 13px;
+    color: #777;
+}
+
+.product-price {
+    font-weight: bold;
+}
+
+.order-footer {
+    padding: 12px 20px;
+    background-color: #fafafa;
+    border-top: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: flex-end;
+    font-size: 15px;
+}
+
+.main-footer {
+    background-color: #1c302b;
+    color: #a0b0ad;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 12px;
+}

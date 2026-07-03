@@ -1,0 +1,17 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+body { background-color: #F7F9F7; color: #2D3A32; display: grid; grid-template-rows: auto auto 1fr auto; min-height: 100vh; }
+header { display: grid; grid-template-columns: 1fr 2fr 1fr; align-items: center; padding: 20px; background-color: white; border-bottom: 2px solid #3F5E4D; }
+.logo { font-size: 24px; font-weight: bold; color: #3F5E4D; text-decoration: none; }
+.busca-header form { display: grid; }
+.busca-header input { width: 100%; padding: 10px; border: 1px solid #3F5E4D; border-radius: 5px; }
+.user-menu { justify-self: end; }
+.user-menu a { color: #2D3A32; text-decoration: none; font-weight: 500; }
+nav { background-color: #3F5E4D; padding: 12px; }
+nav ul { display: grid; grid-auto-flow: column; justify-content: center; gap: 25px; list-style: none; }
+nav a { color: white; text-decoration: none; font-weight: bold; }
+main { padding: 40px 20px; max-width: 1200px; margin: 0 auto; width: 100%; }
+h2 { text-align: center; margin-bottom: 30px; color: #3F5E4D; }
+.form-grid { display: grid; grid-template-columns: 1fr; gap: 15px; max-width: 550px; margin: 0 auto; }
+.form-grid input, .form-grid textarea { padding: 12px; border: 1px solid #3F5E4D; border-radius: 5px; width: 100%; background: white; font-size: 15px; }
+.form-grid button { background-color: #E2B13C; color: #2D3A32; border: none; padding: 14px; border-radius: 5px; cursor: pointer; font-weight: bold; font-size: 16px; }
+footer { background-color: #2D3A32; color: white; text-align: center; padding: 20px; }
